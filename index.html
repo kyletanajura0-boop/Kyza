@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>by kairu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #fff9fb;
+            margin: 0;
+            overflow: hidden;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        /* Container para sa Text para laging nasa TAAS */
+        .text-header {
+            text-align: center;
+            z-index: 100; /* Siniguro nating nasa pinaka-ibabaw */
+            margin-bottom: 80px; /* Nilayuan ang bulaklak para hindi matabunan */
+        }
+
+        .main-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: #ff4d94;
+            margin: 0;
+            text-shadow: 2px 2px 5px rgba(255, 77, 148, 0.2);
+            animation: fadeInDown 1.5s ease-out;
+        }
+
+        .sub-text {
+            font-size: 1.4rem;
+            color: #d02e77;
+            margin-top: 10px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            animation: fadeInUp 1.5s ease-out;
+        }
+
+        /* Flower Styling */
+        .flower-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transform: translateY(30px); /* Binabaan ko ang flower position */
+        }
+
+        .center {
+            width: 55px;
+            height: 55px;
+            background: #ffcc00;
+            border-radius: 50%;
+            position: absolute;
+            z-index: 10;
+            box-shadow: 0 0 20px rgba(255, 204, 0, 0.6);
+        }
+
+        .petal {
+            width: 50px;
+            height: 100px;
+            background: #ff85a2;
+            border-radius: 50%;
+            position: absolute;
+            transform-origin: bottom center;
+            border: 2px solid #ffb6c1;
+            z-index: 5;
+        }
+
+        /* Petal Rotations */
+        .p1 { transform: translateY(-50px) rotate(0deg); }
+        .p2 { transform: translateY(-50px) rotate(45deg); }
+        .p3 { transform: translateY(-50px) rotate(90deg); }
+        .p4 { transform: translateY(-50px) rotate(135deg); }
+        .p5 { transform: translateY(-50px) rotate(180deg); }
+        .p6 { transform: translateY(-50px) rotate(225deg); }
+        .p7 { transform: translateY(-50px) rotate(270deg); }
+        .p8 { transform: translateY(-50px) rotate(315deg); }
+
+        .stem {
+            width: 12px;
+            height: 200px;
+            background: linear-gradient(#3cb371, #2e8b57);
+            position: absolute;
+            top: 50px;
+            border-radius: 6px;
+            z-index: 1;
+        }
+
+        .leaf {
+            width: 50px;
+            height: 25px;
+            background: #2e8b57;
+            border-radius: 100% 0% 100% 0%;
+            position: absolute;
+            top: 130px;
+            left: 15px;
+            transform: rotate(-25deg);
+        }
+
+        /* Animations para sa Text */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="text-header">
+        <h1 class="main-title">Hi Kyza!</h1>
+        <p class="sub-text">Flowers for you 🌸</p>
+    </div>
+
+    <div class="flower-wrapper">
+        <div class="stem"></div>
+        <div class="leaf"></div>
+        <div class="center"></div>
+        <div class="petal p1"></div>
+        <div class="petal p2"></div>
+        <div class="petal p3"></div>
+        <div class="petal p4"></div>
+        <div class="petal p5"></div>
+        <div class="petal p6"></div>
+        <div class="petal p7"></div>
+        <div class="petal p8"></div>
+    </div>
+
+</body>
+</html>
